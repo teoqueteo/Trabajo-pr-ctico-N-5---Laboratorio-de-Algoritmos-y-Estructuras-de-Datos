@@ -1,0 +1,260 @@
+{
+  "products": [
+    {
+      "sku": "FIG001",
+      "name": "Batman Action Figure",
+      "price": 29.99,
+      "stock": 12,
+      "category_path": "Collectibles/Figures/DC",
+      "description": "6-inch poseable Batman figure"
+    },
+    {
+      "sku": "FIG002",
+      "name": "Spider-Man Funko Pop",
+      "price": 12.99,
+      "stock": 25,
+      "category_path": "Collectibles/Figures/Marvel",
+      "description": "Funko Pop! Spider-Man collectible"
+    },
+    {
+      "sku": "POST001",
+      "name": "Vintage Batman Poster",
+      "price": 8.99,
+      "stock": 15,
+      "category_path": "Collectibles/Posters/DC",
+      "description": "Classic Batman movie poster reproduction"
+    },
+    {
+      "sku": "DC001",
+      "name": "Batman: Year One",
+      "price": 15.99,
+      "stock": 25,
+      "category_path": "Comics/DC/Batman",
+      "description": "Classic Batman origin story by Frank Miller"
+    },
+    {
+      "sku": "DC002",
+      "name": "Superman: All-Star",
+      "price": 18.5,
+      "stock": 30,
+      "category_path": "Comics/DC/Superman",
+      "description": "Grant Morrison's take on the Man of Steel"
+    },
+    {
+      "sku": "DC003",
+      "name": "Wonder Woman: Rebirth",
+      "price": 14.75,
+      "stock": 20,
+      "category_path": "Comics/DC/Wonder Woman",
+      "description": "Diana Prince's modern adventures"
+    },
+    {
+      "sku": "DC004",
+      "name": "Justice League: Origin",
+      "price": 22.99,
+      "stock": 15,
+      "category_path": "Comics/DC/Justice League",
+      "description": "The formation of DC's premier superhero team"
+    },
+    {
+      "sku": "POST002",
+      "name": "Marvel Heroes Poster Set",
+      "price": 12.5,
+      "stock": 20,
+      "category_path": "Collectibles/Posters/Marvel",
+      "description": "Set of 3 Marvel superhero posters"
+    },
+    {
+      "sku": "MG001",
+      "name": "Akira Vol. 1",
+      "price": 24.99,
+      "stock": 18,
+      "category_path": "Manga/Seinen/Akira",
+      "description": "Katsuhiro Otomo's cyberpunk masterpiece"
+    },
+    {
+      "sku": "MG002",
+      "name": "One Piece Vol. 1",
+      "price": 9.99,
+      "stock": 60,
+      "category_path": "Manga/Shonen/One Piece",
+      "description": "Eiichiro Oda's pirate adventure epic"
+    },
+    {
+      "sku": "MG003",
+      "name": "Attack on Titan Vol. 1",
+      "price": 10.5,
+      "stock": 55,
+      "category_path": "Manga/Shonen/Attack on Titan",
+      "description": "Hajime Isayama's titan-fighting saga"
+    },
+    {
+      "sku": "MG004",
+      "name": "Death Note Vol. 1",
+      "price": 9.75,
+      "stock": 42,
+      "category_path": "Manga/Shonen/Death Note",
+      "description": "Tsugumi Ohba's psychological thriller"
+    },
+    {
+      "sku": "MG005",
+      "name": "Sailor Moon Vol. 1",
+      "price": 11.99,
+      "stock": 35,
+      "category_path": "Manga/Shojo/Sailor Moon",
+      "description": "Naoko Takeuchi's magical girl classic"
+    },
+    {
+      "sku": "MV001",
+      "name": "Spider-Man: Ultimate Collection",
+      "price": 19.99,
+      "stock": 40,
+      "category_path": "Comics/Marvel/Spider-Man",
+      "description": "Peter Parker's greatest adventures"
+    },
+    {
+      "sku": "MV002",
+      "name": "X-Men: Days of Future Past",
+      "price": 16.25,
+      "stock": 35,
+      "category_path": "Comics/Marvel/X-Men",
+      "description": "Classic dystopian X-Men storyline"
+    },
+    {
+      "sku": "MV003",
+      "name": "Avengers: Infinity War",
+      "price": 21.5,
+      "stock": 28,
+      "category_path": "Comics/Marvel/Avengers",
+      "description": "Earth's Mightiest Heroes face Thanos"
+    },
+    {
+      "sku": "MV004",
+      "name": "Iron Man: Extremis",
+      "price": 17.75,
+      "stock": 22,
+      "category_path": "Comics/Marvel/Iron Man",
+      "description": "Tony Stark's technological evolution"
+    },
+    {
+      "sku": "IMG001",
+      "name": "The Walking Dead Vol. 1",
+      "price": 12.99,
+      "stock": 50,
+      "category_path": "Comics/Image/The Walking Dead",
+      "description": "Robert Kirkman's zombie apocalypse epic"
+    },
+    {
+      "sku": "IMG002",
+      "name": "Saga Vol. 1",
+      "price": 13.5,
+      "stock": 45,
+      "category_path": "Comics/Image/Saga",
+      "description": "Brian K. Vaughan's space opera romance"
+    },
+    {
+      "sku": "IMG003",
+      "name": "Invincible Vol. 1",
+      "price": 14.99,
+      "stock": 38,
+      "category_path": "Comics/Image/Invincible",
+      "description": "Mark Grayson's superhero coming-of-age"
+    },
+    {
+      "sku": "ACC001",
+      "name": "Comic Book Storage Box",
+      "price": 15.99,
+      "stock": 30,
+      "category_path": "Accessories/Storage",
+      "description": "Short comic book storage box"
+    },
+    {
+      "sku": "ACC002",
+      "name": "Comic Book Sleeves (100 pack)",
+      "price": 7.99,
+      "stock": 75,
+      "category_path": "Accessories/Protection",
+      "description": "Clear comic book protective sleeves"
+    },
+    {
+      "sku": "ACC003",
+      "name": "Comic Book Backing Boards (100 pack)",
+      "price": 9.5,
+      "stock": 60,
+      "category_path": "Accessories/Protection",
+      "description": "Acid-free backing boards for comics"
+    },
+    {
+      "sku": "TP001",
+      "name": "Sandman: Preludes & Nocturnes",
+      "price": 16.99,
+      "stock": 32,
+      "category_path": "Comics/Vertigo/Sandman",
+      "description": "Neil Gaiman's masterpiece begins"
+    },
+    {
+      "sku": "TP002",
+      "name": "Preacher Vol. 1",
+      "price": 15.25,
+      "stock": 25,
+      "category_path": "Comics/Vertigo/Preacher",
+      "description": "Garth Ennis's dark supernatural western"
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "CUST0001",
+      "name": "Carlos Rodriguez",
+      "email": "carlos.rodriguez@email.com",
+      "phone": "011-1234-5678"
+    },
+    {
+      "customer_id": "CUST0002",
+      "name": "Maria Gonzalez",
+      "email": "maria.gonzalez@email.com",
+      "phone": "011-2345-6789"
+    },
+    {
+      "customer_id": "CUST0003",
+      "name": "Juan Martinez",
+      "email": "juan.martinez@email.com",
+      "phone": "011-3456-7890"
+    },
+    {
+      "customer_id": "CUST0004",
+      "name": "Ana Lopez",
+      "email": "ana.lopez@email.com",
+      "phone": "011-4567-8901"
+    },
+    {
+      "customer_id": "CUST0005",
+      "name": "Diego Silva",
+      "email": "diego.silva@email.com",
+      "phone": "011-5678-9012"
+    }
+  ],
+  "recently_viewed": {
+    "CUST0001": [
+      "IMG001",
+      "MV001",
+      "DC001"
+    ],
+    "CUST0002": [
+      "MV002",
+      "MG001"
+    ],
+    "CUST0003": [
+      "DC002",
+      "TP001",
+      "MG002",
+      "FIG001"
+    ],
+    "CUST0004": [],
+    "CUST0005": [
+      "ACC001",
+      "POST001"
+    ]
+  },
+  "order_counter": 1,
+  "customer_counter": 6
+}

@@ -1,0 +1,1185 @@
+{
+  "products": [
+    {
+      "sku": "DC001",
+      "name": "Batman: Year One",
+      "price": 15.99,
+      "stock": 25,
+      "category_path": "Comics/DC/Batman",
+      "description": "Classic Batman origin story by Frank Miller"
+    },
+    {
+      "sku": "DC002",
+      "name": "Superman: All-Star",
+      "price": 18.50,
+      "stock": 30,
+      "category_path": "Comics/DC/Superman",
+      "description": "Grant Morrison's take on the Man of Steel"
+    },
+    {
+      "sku": "DC003",
+      "name": "Wonder Woman: Rebirth",
+      "price": 14.75,
+      "stock": 20,
+      "category_path": "Comics/DC/Wonder Woman",
+      "description": "Diana Prince's modern adventures"
+    },
+    {
+      "sku": "DC004",
+      "name": "Justice League: Origin",
+      "price": 22.99,
+      "stock": 15,
+      "category_path": "Comics/DC/Justice League",
+      "description": "The formation of DC's premier superhero team"
+    },
+    {
+      "sku": "DC005",
+      "name": "Batman: The Dark Knight Returns",
+      "price": 19.99,
+      "stock": 40,
+      "category_path": "Comics/DC/Batman",
+      "description": "Frank Miller's dystopian Batman masterpiece"
+    },
+    {
+      "sku": "DC006",
+      "name": "Batman: The Killing Joke",
+      "price": 16.50,
+      "stock": 35,
+      "category_path": "Comics/DC/Batman",
+      "description": "Alan Moore's psychological Joker story"
+    },
+    {
+      "sku": "DC007",
+      "name": "Batman: Hush",
+      "price": 24.99,
+      "stock": 28,
+      "category_path": "Comics/DC/Batman",
+      "description": "Jeph Loeb and Jim Lee's Batman mystery"
+    },
+    {
+      "sku": "DC008",
+      "name": "Superman: Red Son",
+      "price": 17.25,
+      "stock": 22,
+      "category_path": "Comics/DC/Superman",
+      "description": "What if Superman landed in Soviet Russia?"
+    },
+    {
+      "sku": "DC009",
+      "name": "Superman: Kingdom Come",
+      "price": 21.99,
+      "stock": 18,
+      "category_path": "Comics/DC/Superman",
+      "description": "Alex Ross's painted superhero epic"
+    },
+    {
+      "sku": "DC010",
+      "name": "Wonder Woman: Gods and Mortals",
+      "price": 15.75,
+      "stock": 26,
+      "category_path": "Comics/DC/Wonder Woman",
+      "description": "George Perez's Wonder Woman reboot"
+    },
+    {
+      "sku": "DC011",
+      "name": "Flash: Born to Run",
+      "price": 13.99,
+      "stock": 32,
+      "category_path": "Comics/DC/Flash",
+      "description": "Wally West becomes the Flash"
+    },
+    {
+      "sku": "DC012",
+      "name": "Green Lantern: Emerald Twilight",
+      "price": 16.99,
+      "stock": 24,
+      "category_path": "Comics/DC/Green Lantern",
+      "description": "Hal Jordan's fall from grace"
+    },
+    {
+      "sku": "DC013",
+      "name": "Aquaman: The Trident of Neptune",
+      "price": 14.50,
+      "stock": 19,
+      "category_path": "Comics/DC/Aquaman",
+      "description": "Arthur Curry's underwater adventures"
+    },
+    {
+      "sku": "DC014",
+      "name": "Teen Titans: The Terror of Trigon",
+      "price": 18.25,
+      "stock": 21,
+      "category_path": "Comics/DC/Teen Titans",
+      "description": "The Titans face Raven's demonic father"
+    },
+    {
+      "sku": "DC015",
+      "name": "Watchmen",
+      "price": 26.99,
+      "stock": 45,
+      "category_path": "Comics/DC/Watchmen",
+      "description": "Alan Moore's deconstruction of superheroes"
+    },
+    {
+      "sku": "MV001",
+      "name": "Spider-Man: Ultimate Collection",
+      "price": 19.99,
+      "stock": 40,
+      "category_path": "Comics/Marvel/Spider-Man",
+      "description": "Peter Parker's greatest adventures"
+    },
+    {
+      "sku": "MV002",
+      "name": "X-Men: Days of Future Past",
+      "price": 16.25,
+      "stock": 35,
+      "category_path": "Comics/Marvel/X-Men",
+      "description": "Classic dystopian X-Men storyline"
+    },
+    {
+      "sku": "MV003",
+      "name": "Avengers: Infinity War",
+      "price": 21.50,
+      "stock": 28,
+      "category_path": "Comics/Marvel/Avengers",
+      "description": "Earth's Mightiest Heroes face Thanos"
+    },
+    {
+      "sku": "MV004",
+      "name": "Iron Man: Extremis",
+      "price": 17.75,
+      "stock": 22,
+      "category_path": "Comics/Marvel/Iron Man",
+      "description": "Tony Stark's technological evolution"
+    },
+    {
+      "sku": "MV005",
+      "name": "Spider-Man: Kraven's Last Hunt",
+      "price": 18.99,
+      "stock": 33,
+      "category_path": "Comics/Marvel/Spider-Man",
+      "description": "The definitive Kraven the Hunter story"
+    },
+    {
+      "sku": "MV006",
+      "name": "X-Men: Dark Phoenix Saga",
+      "price": 23.50,
+      "stock": 29,
+      "category_path": "Comics/Marvel/X-Men",
+      "description": "Jean Grey's transformation into Dark Phoenix"
+    },
+    {
+      "sku": "MV007",
+      "name": "Fantastic Four: Galactus Trilogy",
+      "price": 20.25,
+      "stock": 26,
+      "category_path": "Comics/Marvel/Fantastic Four",
+      "description": "The first appearance of Galactus and Silver Surfer"
+    },
+    {
+      "sku": "MV008",
+      "name": "Captain America: Winter Soldier",
+      "price": 17.99,
+      "stock": 31,
+      "category_path": "Comics/Marvel/Captain America",
+      "description": "Bucky Barnes returns as the Winter Soldier"
+    },
+    {
+      "sku": "MV009",
+      "name": "Thor: God of Thunder",
+      "price": 19.25,
+      "stock": 24,
+      "category_path": "Comics/Marvel/Thor",
+      "description": "Jason Aaron's epic Thor saga"
+    },
+    {
+      "sku": "MV010",
+      "name": "Hulk: Planet Hulk",
+      "price": 22.75,
+      "stock": 27,
+      "category_path": "Comics/Marvel/Hulk",
+      "description": "Hulk becomes a gladiator on alien world"
+    },
+    {
+      "sku": "MV011",
+      "name": "Daredevil: Born Again",
+      "price": 16.75,
+      "stock": 30,
+      "category_path": "Comics/Marvel/Daredevil",
+      "description": "Frank Miller's return to Daredevil"
+    },
+    {
+      "sku": "MV012",
+      "name": "Punisher: Welcome Back Frank",
+      "price": 15.99,
+      "stock": 25,
+      "category_path": "Comics/Marvel/Punisher",
+      "description": "Garth Ennis reinvents the Punisher"
+    },
+    {
+      "sku": "MV013",
+      "name": "Deadpool: Merc with a Mouth",
+      "price": 14.50,
+      "stock": 38,
+      "category_path": "Comics/Marvel/Deadpool",
+      "description": "Wade Wilson's irreverent adventures"
+    },
+    {
+      "sku": "MV014",
+      "name": "Wolverine: Origin",
+      "price": 18.25,
+      "stock": 32,
+      "category_path": "Comics/Marvel/Wolverine",
+      "description": "The secret origin of Logan"
+    },
+    {
+      "sku": "MV015",
+      "name": "Doctor Strange: Into the Dark Dimension",
+      "price": 17.50,
+      "stock": 23,
+      "category_path": "Comics/Marvel/Doctor Strange",
+      "description": "Stephen Strange battles Dormammu"
+    },
+    {
+      "sku": "IMG001",
+      "name": "The Walking Dead Vol. 1",
+      "price": 12.99,
+      "stock": 50,
+      "category_path": "Comics/Image/The Walking Dead",
+      "description": "Robert Kirkman's zombie apocalypse epic"
+    },
+    {
+      "sku": "IMG002",
+      "name": "Saga Vol. 1",
+      "price": 13.50,
+      "stock": 45,
+      "category_path": "Comics/Image/Saga",
+      "description": "Brian K. Vaughan's space opera romance"
+    },
+    {
+      "sku": "IMG003",
+      "name": "Invincible Vol. 1",
+      "price": 14.99,
+      "stock": 38,
+      "category_path": "Comics/Image/Invincible",
+      "description": "Mark Grayson's superhero coming-of-age"
+    },
+    {
+      "sku": "IMG004",
+      "name": "Spawn: Origins",
+      "price": 16.75,
+      "stock": 34,
+      "category_path": "Comics/Image/Spawn",
+      "description": "Todd McFarlane's hellish anti-hero"
+    },
+    {
+      "sku": "IMG005",
+      "name": "Savage Dragon: Baptism of Fire",
+      "price": 13.25,
+      "stock": 28,
+      "category_path": "Comics/Image/Savage Dragon",
+      "description": "Erik Larsen's police officer with a fin"
+    },
+    {
+      "sku": "IMG006",
+      "name": "Chew Vol. 1: Taster's Choice",
+      "price": 12.75,
+      "stock": 31,
+      "category_path": "Comics/Image/Chew",
+      "description": "John Layman's bizarre culinary detective story"
+    },
+    {
+      "sku": "IMG007",
+      "name": "Y: The Last Man Vol. 1",
+      "price": 15.50,
+      "stock": 37,
+      "category_path": "Comics/Image/Y The Last Man",
+      "description": "The last man on Earth in a world of women"
+    },
+    {
+      "sku": "IMG008",
+      "name": "Preacher Vol. 1",
+      "price": 17.99,
+      "stock": 29,
+      "category_path": "Comics/Image/Preacher",
+      "description": "Garth Ennis's dark supernatural western"
+    },
+    {
+      "sku": "VT001",
+      "name": "Sandman: Preludes & Nocturnes",
+      "price": 16.99,
+      "stock": 32,
+      "category_path": "Comics/Vertigo/Sandman",
+      "description": "Neil Gaiman's masterpiece begins"
+    },
+    {
+      "sku": "VT002",
+      "name": "Hellblazer: Dangerous Habits",
+      "price": 15.25,
+      "stock": 25,
+      "category_path": "Comics/Vertigo/Hellblazer",
+      "description": "John Constantine's darkest hour"
+    },
+    {
+      "sku": "VT003",
+      "name": "Fables Vol. 1: Legends in Exile",
+      "price": 14.75,
+      "stock": 33,
+      "category_path": "Comics/Vertigo/Fables",
+      "description": "Fairy tale characters in modern New York"
+    },
+    {
+      "sku": "VT004",
+      "name": "Transmetropolitan Vol. 1",
+      "price": 13.99,
+      "stock": 27,
+      "category_path": "Comics/Vertigo/Transmetropolitan",
+      "description": "Warren Ellis's cyberpunk journalism"
+    },
+    {
+      "sku": "MG001",
+      "name": "Akira Vol. 1",
+      "price": 24.99,
+      "stock": 18,
+      "category_path": "Manga/Seinen/Akira",
+      "description": "Katsuhiro Otomo's cyberpunk masterpiece"
+    },
+    {
+      "sku": "MG002",
+      "name": "One Piece Vol. 1",
+      "price": 9.99,
+      "stock": 60,
+      "category_path": "Manga/Shonen/One Piece",
+      "description": "Eiichiro Oda's pirate adventure epic"
+    },
+    {
+      "sku": "MG003",
+      "name": "Attack on Titan Vol. 1",
+      "price": 10.50,
+      "stock": 55,
+      "category_path": "Manga/Shonen/Attack on Titan",
+      "description": "Hajime Isayama's titan-fighting saga"
+    },
+    {
+      "sku": "MG004",
+      "name": "Death Note Vol. 1",
+      "price": 9.75,
+      "stock": 42,
+      "category_path": "Manga/Shonen/Death Note",
+      "description": "Tsugumi Ohba's psychological thriller"
+    },
+    {
+      "sku": "MG005",
+      "name": "Sailor Moon Vol. 1",
+      "price": 11.99,
+      "stock": 35,
+      "category_path": "Manga/Shojo/Sailor Moon",
+      "description": "Naoko Takeuchi's magical girl classic"
+    },
+    {
+      "sku": "MG006",
+      "name": "Dragon Ball Vol. 1",
+      "price": 9.50,
+      "stock": 48,
+      "category_path": "Manga/Shonen/Dragon Ball",
+      "description": "Akira Toriyama's martial arts adventure"
+    },
+    {
+      "sku": "MG007",
+      "name": "Naruto Vol. 1",
+      "price": 9.99,
+      "stock": 52,
+      "category_path": "Manga/Shonen/Naruto",
+      "description": "Masashi Kishimoto's ninja story"
+    },
+    {
+      "sku": "MG008",
+      "name": "Bleach Vol. 1",
+      "price": 9.75,
+      "stock": 44,
+      "category_path": "Manga/Shonen/Bleach",
+      "description": "Tite Kubo's soul reaper adventure"
+    },
+    {
+      "sku": "MG009",
+      "name": "My Hero Academia Vol. 1",
+      "price": 10.25,
+      "stock": 47,
+      "category_path": "Manga/Shonen/My Hero Academia",
+      "description": "Kohei Horikoshi's superhero school story"
+    },
+    {
+      "sku": "MG010",
+      "name": "Demon Slayer Vol. 1",
+      "price": 10.50,
+      "stock": 41,
+      "category_path": "Manga/Shonen/Demon Slayer",
+      "description": "Koyoharu Gotouge's demon hunting tale"
+    },
+    {
+      "sku": "MG011",
+      "name": "Fullmetal Alchemist Vol. 1",
+      "price": 10.75,
+      "stock": 39,
+      "category_path": "Manga/Shonen/Fullmetal Alchemist",
+      "description": "Hiromu Arakawa's alchemical adventure"
+    },
+    {
+      "sku": "MG012",
+      "name": "Hunter x Hunter Vol. 1",
+      "price": 11.25,
+      "stock": 36,
+      "category_path": "Manga/Shonen/Hunter x Hunter",
+      "description": "Yoshihiro Togashi's hunter examination"
+    },
+    {
+      "sku": "MG013",
+      "name": "Fruits Basket Vol. 1",
+      "price": 10.99,
+      "stock": 33,
+      "category_path": "Manga/Shojo/Fruits Basket",
+      "description": "Natsuki Takaya's zodiac curse story"
+    },
+    {
+      "sku": "MG014",
+      "name": "Ouran High School Host Club Vol. 1",
+      "price": 11.50,
+      "stock": 28,
+      "category_path": "Manga/Shojo/Ouran High School Host Club",
+      "description": "Bisco Hatori's romantic comedy"
+    },
+    {
+      "sku": "MG015",
+      "name": "Cardcaptor Sakura Vol. 1",
+      "price": 12.25,
+      "stock": 31,
+      "category_path": "Manga/Shojo/Cardcaptor Sakura",
+      "description": "CLAMP's magical card collecting adventure"
+    },
+    {
+      "sku": "MG016",
+      "name": "Berserk Vol. 1",
+      "price": 13.99,
+      "stock": 24,
+      "category_path": "Manga/Seinen/Berserk",
+      "description": "Kentaro Miura's dark fantasy epic"
+    },
+    {
+      "sku": "MG017",
+      "name": "Ghost in the Shell Vol. 1",
+      "price": 14.50,
+      "stock": 22,
+      "category_path": "Manga/Seinen/Ghost in the Shell",
+      "description": "Masamune Shirow's cyberpunk classic"
+    },
+    {
+      "sku": "MG018",
+      "name": "Monster Vol. 1",
+      "price": 12.75,
+      "stock": 26,
+      "category_path": "Manga/Seinen/Monster",
+      "description": "Naoki Urasawa's psychological thriller"
+    },
+    {
+      "sku": "MG019",
+      "name": "20th Century Boys Vol. 1",
+      "price": 13.25,
+      "stock": 23,
+      "category_path": "Manga/Seinen/20th Century Boys",
+      "description": "Naoki Urasawa's mystery masterpiece"
+    },
+    {
+      "sku": "MG020",
+      "name": "Vagabond Vol. 1",
+      "price": 15.75,
+      "stock": 20,
+      "category_path": "Manga/Seinen/Vagabond",
+      "description": "Takehiko Inoue's samurai epic"
+    },
+    {
+      "sku": "FIG001",
+      "name": "Batman Action Figure",
+      "price": 29.99,
+      "stock": 12,
+      "category_path": "Collectibles/Figures/DC",
+      "description": "6-inch poseable Batman figure"
+    },
+    {
+      "sku": "FIG002",
+      "name": "Spider-Man Funko Pop",
+      "price": 12.99,
+      "stock": 25,
+      "category_path": "Collectibles/Figures/Marvel",
+      "description": "Funko Pop! Spider-Man collectible"
+    },
+    {
+      "sku": "FIG003",
+      "name": "Superman Statue",
+      "price": 89.99,
+      "stock": 8,
+      "category_path": "Collectibles/Statues/DC",
+      "description": "Premium 12-inch Superman statue"
+    },
+    {
+      "sku": "FIG004",
+      "name": "Wonder Woman Action Figure",
+      "price": 32.50,
+      "stock": 15,
+      "category_path": "Collectibles/Figures/DC",
+      "description": "Highly detailed Wonder Woman figure"
+    },
+    {
+      "sku": "FIG005",
+      "name": "Iron Man Hot Toys Figure",
+      "price": 249.99,
+      "stock": 5,
+      "category_path": "Collectibles/Premium Figures/Marvel",
+      "description": "1/6 scale movie-accurate Iron Man figure"
+    },
+    {
+      "sku": "FIG006",
+      "name": "Captain America Shield Replica",
+      "price": 159.99,
+      "stock": 7,
+      "category_path": "Collectibles/Replicas/Marvel",
+      "description": "Full-size metal Captain America shield"
+    },
+    {
+      "sku": "FIG007",
+      "name": "Joker Statue",
+      "price": 124.99,
+      "stock": 6,
+      "category_path": "Collectibles/Statues/DC",
+      "description": "Limited edition Joker statue by Sideshow"
+    },
+    {
+      "sku": "FIG008",
+      "name": "Wolverine Claws Replica",
+      "price": 79.99,
+      "stock": 11,
+      "category_path": "Collectibles/Replicas/Marvel",
+      "description": "Movie-accurate retractable Wolverine claws"
+    },
+    {
+      "sku": "FIG009",
+      "name": "Thanos Infinity Gauntlet",
+      "price": 199.99,
+      "stock": 4,
+      "category_path": "Collectibles/Replicas/Marvel",
+      "description": "Life-size Infinity Gauntlet with LED stones"
+    },
+    {
+      "sku": "FIG010",
+      "name": "Green Lantern Ring Set",
+      "price": 45.99,
+      "stock": 18,
+      "category_path": "Collectibles/Jewelry/DC",
+      "description": "Complete set of Lantern Corps rings"
+    },
+    {
+      "sku": "FIG011",
+      "name": "Goku Super Saiyan Figure",
+      "price": 38.75,
+      "stock": 21,
+      "category_path": "Collectibles/Figures/Anime",
+      "description": "Dragon Ball Z Super Saiyan Goku figure"
+    },
+    {
+      "sku": "FIG012",
+      "name": "Naruto Rasengan Figure",
+      "price": 42.50,
+      "stock": 16,
+      "category_path": "Collectibles/Figures/Anime",
+      "description": "Naruto with Rasengan special effect"
+    },
+    {
+      "sku": "FIG013",
+      "name": "Attack on Titan Eren Figure",
+      "price": 55.99,
+      "stock": 13,
+      "category_path": "Collectibles/Figures/Anime",
+      "description": "Eren Yeager in 3D Maneuver Gear"
+    },
+    {
+      "sku": "FIG014",
+      "name": "One Piece Luffy Gear 4 Figure",
+      "price": 67.25,
+      "stock": 9,
+      "category_path": "Collectibles/Figures/Anime",
+      "description": "Monkey D. Luffy in Gear Fourth form"
+    },
+    {
+      "sku": "FIG015",
+      "name": "Death Note Light Yagami Nendoroid",
+      "price": 48.99,
+      "stock": 14,
+      "category_path": "Collectibles/Figures/Anime",
+      "description": "Cute chibi-style Light Yagami figure"
+    },
+    {
+      "sku": "POST001",
+      "name": "Vintage Batman Poster",
+      "price": 8.99,
+      "stock": 15,
+      "category_path": "Collectibles/Posters/DC",
+      "description": "Classic Batman movie poster reproduction"
+    },
+    {
+      "sku": "POST002",
+      "name": "Marvel Heroes Poster Set",
+      "price": 12.50,
+      "stock": 20,
+      "category_path": "Collectibles/Posters/Marvel",
+      "description": "Set of 3 Marvel superhero posters"
+    },
+    {
+      "sku": "POST003",
+      "name": "Justice League Movie Poster",
+      "price": 9.75,
+      "stock": 22,
+      "category_path": "Collectibles/Posters/DC",
+      "description": "Official Justice League movie poster"
+    },
+    {
+      "sku": "POST004",
+      "name": "Avengers Endgame Poster",
+      "price": 11.25,
+      "stock": 18,
+      "category_path": "Collectibles/Posters/Marvel",
+      "description": "Epic Avengers Endgame movie poster"
+    },
+    {
+      "sku": "POST005",
+      "name": "Wonder Woman 1984 Poster",
+      "price": 10.50,
+      "stock": 16,
+      "category_path": "Collectibles/Posters/DC",
+      "description": "Wonder Woman 1984 theatrical poster"
+    },
+    {
+      "sku": "POST006",
+      "name": "Spider-Man No Way Home Poster",
+      "price": 12.99,
+      "stock": 24,
+      "category_path": "Collectibles/Posters/Marvel",
+      "description": "Three Spider-Men unite poster"
+    },
+    {
+      "sku": "POST007",
+      "name": "Akira Movie Poster",
+      "price": 13.75,
+      "stock": 12,
+      "category_path": "Collectibles/Posters/Anime",
+      "description": "Classic Akira anime movie poster"
+    },
+    {
+      "sku": "POST008",
+      "name": "Studio Ghibli Collection Poster",
+      "price": 15.99,
+      "stock": 19,
+      "category_path": "Collectibles/Posters/Anime",
+      "description": "Beautiful Studio Ghibli characters poster"
+    },
+    {
+      "sku": "POST009",
+      "name": "Dragon Ball Z Poster",
+      "price": 9.25,
+      "stock": 27,
+      "category_path": "Collectibles/Posters/Anime",
+      "description": "Classic DBZ character lineup poster"
+    },
+    {
+      "sku": "POST010",
+      "name": "My Hero Academia Class 1-A Poster",
+      "price": 10.75,
+      "stock": 21,
+      "category_path": "Collectibles/Posters/Anime",
+      "description": "All Class 1-A students together"
+    },
+    {
+      "sku": "ACC001",
+      "name": "Comic Book Storage Box",
+      "price": 15.99,
+      "stock": 30,
+      "category_path": "Accessories/Storage",
+      "description": "Short comic book storage box"
+    },
+    {
+      "sku": "ACC002",
+      "name": "Comic Book Sleeves (100 pack)",
+      "price": 7.99,
+      "stock": 75,
+      "category_path": "Accessories/Protection",
+      "description": "Clear comic book protective sleeves"
+    },
+    {
+      "sku": "ACC003",
+      "name": "Comic Book Backing Boards (100 pack)",
+      "price": 9.50,
+      "stock": 60,
+      "category_path": "Accessories/Protection",
+      "description": "Acid-free backing boards for comics"
+    },
+    {
+      "sku": "ACC004",
+      "name": "Long Comic Storage Box",
+      "price": 22.99,
+      "stock": 25,
+      "category_path": "Accessories/Storage",
+      "description": "Long comic book storage box holds 300 comics"
+    },
+    {
+      "sku": "ACC005",
+      "name": "Comic Dividers Set",
+      "price": 12.75,
+      "stock": 40,
+      "category_path": "Accessories/Organization",
+      "description": "Alphabetical dividers for comic organization"
+    },
+    {
+      "sku": "ACC006",
+      "name": "UV Protection Sleeves (50 pack)",
+      "price": 14.99,
+      "stock": 35,
+      "category_path": "Accessories/Protection",
+      "description": "Premium UV-blocking comic sleeves"
+    },
+    {
+      "sku": "ACC007",
+      "name": "Comic Book Stand",
+      "price": 8.50,
+      "stock": 28,
+      "category_path": "Accessories/Display",
+      "description": "Acrylic stand for displaying comics"
+    },
+    {
+      "sku": "ACC008",
+      "name": "Magazine Storage Box",
+      "price": 18.25,
+      "stock": 22,
+      "category_path": "Accessories/Storage",
+      "description": "Storage box for magazines and trades"
+    },
+    {
+      "sku": "ACC009",
+      "name": "Comic Pressing Kit",
+      "price": 45.99,
+      "stock": 12,
+      "category_path": "Accessories/Restoration",
+      "description": "Professional comic book pressing kit"
+    },
+    {
+      "sku": "ACC010",
+      "name": "Grading Submission Forms (25 pack)",
+      "price": 5.99,
+      "stock": 50,
+      "category_path": "Accessories/Grading",
+      "description": "Official comic grading submission forms"
+    },
+    {
+      "sku": "APP001",
+      "name": "Batman T-Shirt",
+      "price": 19.99,
+      "stock": 45,
+      "category_path": "Apparel/T-Shirts/DC",
+      "description": "Classic Batman logo t-shirt"
+    },
+    {
+      "sku": "APP002",
+      "name": "Spider-Man Hoodie",
+      "price": 39.99,
+      "stock": 32,
+      "category_path": "Apparel/Hoodies/Marvel",
+      "description": "Red Spider-Man hoodie with web design"
+    },
+    {
+      "sku": "APP003",
+      "name": "Wonder Woman Cape",
+      "price": 29.99,
+      "stock": 18,
+      "category_path": "Apparel/Costumes/DC",
+      "description": "Wonder Woman costume cape"
+    },
+    {
+      "sku": "APP004",
+      "name": "Avengers Baseball Cap",
+      "price": 16.50,
+      "stock": 38,
+      "category_path": "Apparel/Hats/Marvel",
+      "description": "Embroidered Avengers logo cap"
+    },
+    {
+      "sku": "APP005",
+      "name": "Justice League Polo Shirt",
+      "price": 34.99,
+      "stock": 24,
+      "category_path": "Apparel/Polo Shirts/DC",
+      "description": "Professional Justice League polo"
+    },
+    {
+      "sku": "APP006",
+      "name": "X-Men Jacket",
+      "price": 59.99,
+      "stock": 15,
+      "category_path": "Apparel/Jackets/Marvel",
+      "description": "X-Men team jacket with patches"
+    },
+    {
+      "sku": "APP007",
+      "name": "Flash Running Shorts",
+      "price": 22.75,
+      "stock": 28,
+      "category_path": "Apparel/Shorts/DC",
+      "description": "Athletic shorts with Flash lightning"
+    },
+    {
+      "sku": "APP008",
+      "name": "Thor Hammer Necklace",
+      "price": 24.99,
+      "stock": 33,
+      "category_path": "Apparel/Jewelry/Marvel",
+      "description": "Mjolnir pendant necklace"
+    },
+    {
+      "sku": "APP009",
+      "name": "Green Lantern Ring",
+      "price": 18.99,
+      "stock": 26,
+      "category_path": "Apparel/Jewelry/DC",
+      "description": "Light-up Green Lantern power ring"
+    },
+    {
+      "sku": "APP010",
+      "name": "Deadpool Mask",
+      "price": 25.50,
+      "stock": 21,
+      "category_path": "Apparel/Costumes/Marvel",
+      "description": "Full-head Deadpool mask"
+    },
+    {
+      "sku": "GAME001",
+      "name": "Batman Arkham Knight PS4",
+      "price": 49.99,
+      "stock": 20,
+      "category_path": "Games/PlayStation/Action",
+      "description": "Batman's final Arkham adventure"
+    },
+    {
+      "sku": "GAME002",
+      "name": "Spider-Man Miles Morales PS5",
+      "price": 59.99,
+      "stock": 18,
+      "category_path": "Games/PlayStation/Action",
+      "description": "Miles Morales swings into action"
+    },
+    {
+      "sku": "GAME003",
+      "name": "Injustice 2 Xbox One",
+      "price": 39.99,
+      "stock": 25,
+      "category_path": "Games/Xbox/Fighting",
+      "description": "DC superheroes battle it out"
+    },
+    {
+      "sku": "GAME004",
+      "name": "Marvel Ultimate Alliance 3 Switch",
+      "price": 54.99,
+      "stock": 22,
+      "category_path": "Games/Nintendo Switch/Action",
+      "description": "Marvel heroes unite on Switch"
+    },
+    {
+      "sku": "GAME005",
+      "name": "DC Universe Online PC",
+      "price": 29.99,
+      "stock": 15,
+      "category_path": "Games/PC/MMO",
+      "description": "Create your own DC superhero"
+    },
+    {
+      "sku": "GAME006",
+      "name": "X-Men Origins Wolverine PS3",
+      "price": 19.99,
+      "stock": 12,
+      "category_path": "Games/PlayStation/Action",
+      "description": "Unleash Wolverine's claws"
+    },
+    {
+      "sku": "GAME007",
+      "name": "Superman Returns Xbox 360",
+      "price": 24.99,
+      "stock": 8,
+      "category_path": "Games/Xbox/Action",
+      "description": "Fly through Metropolis as Superman"
+    },
+    {
+      "sku": "GAME008",
+      "name": "Marvel vs Capcom Infinite",
+      "price": 44.99,
+      "stock": 16,
+      "category_path": "Games/Multi-Platform/Fighting",
+      "description": "Marvel meets Capcom fighters"
+    },
+    {
+      "sku": "BOOK001",
+      "name": "The Art of Marvel Studios",
+      "price": 39.99,
+      "stock": 14,
+      "category_path": "Books/Art Books/Marvel",
+      "description": "Behind the scenes Marvel movie art"
+    },
+    {
+      "sku": "BOOK002",
+      "name": "DC Comics Encyclopedia",
+      "price": 34.99,
+      "stock": 18,
+      "category_path": "Books/Reference/DC",
+      "description": "Complete guide to DC characters"
+    },
+    {
+      "sku": "BOOK003",
+      "name": "Stan Lee Biography",
+      "price": 16.99,
+      "stock": 25,
+      "category_path": "Books/Biography/Marvel",
+      "description": "The life story of Stan Lee"
+    },
+    {
+      "sku": "BOOK004",
+      "name": "How to Draw Comics",
+      "price": 22.50,
+      "stock": 30,
+      "category_path": "Books/Instructional/Art",
+      "description": "Learn comic book illustration"
+    },
+    {
+      "sku": "BOOK005",
+      "name": "Manga Drawing Techniques",
+      "price": 19.75,
+      "stock": 27,
+      "category_path": "Books/Instructional/Manga",
+      "description": "Master manga art style"
+    },
+    {
+      "sku": "RARE001",
+      "name": "Amazing Fantasy #15 Reprint",
+      "price": 299.99,
+      "stock": 3,
+      "category_path": "Rare/Reprints/Marvel",
+      "description": "First Spider-Man appearance reprint"
+    },
+    {
+      "sku": "RARE002",
+      "name": "Action Comics #1 Millennium Edition",
+      "price": 199.99,
+      "stock": 5,
+      "category_path": "Rare/Reprints/DC",
+      "description": "Superman's first appearance millennium reprint"
+    },
+    {
+      "sku": "RARE003",
+      "name": "X-Men #1 Signed Stan Lee",
+      "price": 2499.99,
+      "stock": 1,
+      "category_path": "Rare/Signed/Marvel",
+      "description": "X-Men #1 signed by Stan Lee with COA"
+    },
+    {
+      "sku": "RARE004",
+      "name": "Batman #1 Facsimile Edition",
+      "price": 149.99,
+      "stock": 4,
+      "category_path": "Rare/Reprints/DC",
+      "description": "Exact reproduction of Batman #1"
+    },
+    {
+      "sku": "RARE005",
+      "name": "Incredible Hulk #181 Reprint",
+      "price": 399.99,
+      "stock": 2,
+      "category_path": "Rare/Reprints/Marvel",
+      "description": "First Wolverine appearance reprint"
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "CUST0001",
+      "name": "Carlos Rodriguez",
+      "email": "carlos.rodriguez@email.com",
+      "phone": "011-1234-5678"
+    },
+    {
+      "customer_id": "CUST0002",
+      "name": "Maria Gonzalez",
+      "email": "maria.gonzalez@email.com",
+      "phone": "011-2345-6789"
+    },
+    {
+      "customer_id": "CUST0003",
+      "name": "Juan Martinez",
+      "email": "juan.martinez@email.com",
+      "phone": "011-3456-7890"
+    },
+    {
+      "customer_id": "CUST0004",
+      "name": "Ana Lopez",
+      "email": "ana.lopez@email.com",
+      "phone": "011-4567-8901"
+    },
+    {
+      "customer_id": "CUST0005",
+      "name": "Diego Silva",
+      "email": "diego.silva@email.com",
+      "phone": "011-5678-9012"
+    },
+    {
+      "customer_id": "CUST0006",
+      "name": "Sofia Chen",
+      "email": "sofia.chen@email.com",
+      "phone": "011-6789-0123"
+    },
+    {
+      "customer_id": "CUST0007",
+      "name": "Miguel Santos",
+      "email": "miguel.santos@email.com",
+      "phone": "011-7890-1234"
+    },
+    {
+      "customer_id": "CUST0008",
+      "name": "Isabella Torres",
+      "email": "isabella.torres@email.com",
+      "phone": "011-8901-2345"
+    },
+    {
+      "customer_id": "CUST0009",
+      "name": "Roberto Kim",
+      "email": "roberto.kim@email.com",
+      "phone": "011-9012-3456"
+    },
+    {
+      "customer_id": "CUST0010",
+      "name": "Lucia Fernandez",
+      "email": "lucia.fernandez@email.com",
+      "phone": "011-0123-4567"
+    },
+    {
+      "customer_id": "CUST0011",
+      "name": "Gabriel Moreno",
+      "email": "gabriel.moreno@email.com",
+      "phone": "011-1357-2468"
+    },
+    {
+      "customer_id": "CUST0012",
+      "name": "Valentina Ruiz",
+      "email": "valentina.ruiz@email.com",
+      "phone": "011-2468-1357"
+    },
+    {
+      "customer_id": "CUST0013",
+      "name": "Leonardo Vargas",
+      "email": "leonardo.vargas@email.com",
+      "phone": "011-3579-2468"
+    },
+    {
+      "customer_id": "CUST0014",
+      "name": "Camila Jimenez",
+      "email": "camila.jimenez@email.com",
+      "phone": "011-4680-1357"
+    },
+    {
+      "customer_id": "CUST0015",
+      "name": "Sebastian Herrera",
+      "email": "sebastian.herrera@email.com",
+      "phone": "011-5791-2468"
+    },
+    {
+      "customer_id": "CUST0016",
+      "name": "Natalia Castro",
+      "email": "natalia.castro@email.com",
+      "phone": "011-6802-3579"
+    },
+    {
+      "customer_id": "CUST0017",
+      "name": "Mateo Reyes",
+      "email": "mateo.reyes@email.com",
+      "phone": "011-7913-4680"
+    },
+    {
+      "customer_id": "CUST0018",
+      "name": "Catalina Mendoza",
+      "email": "catalina.mendoza@email.com",
+      "phone": "011-8024-5791"
+    },
+    {
+      "customer_id": "CUST0019",
+      "name": "Alejandro Gutierrez",
+      "email": "alejandro.gutierrez@email.com",
+      "phone": "011-9135-6802"
+    },
+    {
+      "customer_id": "CUST0020",
+      "name": "Martina Delgado",
+      "email": "martina.delgado@email.com",
+      "phone": "011-0246-7913"
+    },
+    {
+      "customer_id": "CUST0021",
+      "name": "Francisco Aguilar",
+      "email": "francisco.aguilar@email.com",
+      "phone": "011-1357-8024"
+    },
+    {
+      "customer_id": "CUST0022",
+      "name": "Antonella Vega",
+      "email": "antonella.vega@email.com",
+      "phone": "011-2468-9135"
+    },
+    {
+      "customer_id": "CUST0023",
+      "name": "Emilio Romero",
+      "email": "emilio.romero@email.com",
+      "phone": "011-3579-0246"
+    },
+    {
+      "customer_id": "CUST0024",
+      "name": "Regina Ortega",
+      "email": "regina.ortega@email.com",
+      "phone": "011-4680-1357"
+    },
+    {
+      "customer_id": "CUST0025",
+      "name": "Patricio Medina",
+      "email": "patricio.medina@email.com",
+      "phone": "011-5791-2468"
+    }
+  ],
+  "recently_viewed": {
+    "CUST0001": ["DC001", "MV001", "IMG001", "MG002", "FIG001"],
+    "CUST0002": ["MV002", "MG001", "DC002", "FIG002"],
+    "CUST0003": ["DC002", "VT001", "MG002", "FIG001", "POST001"],
+    "CUST0004": ["APP001", "GAME001", "BOOK001"],
+    "CUST0005": ["ACC001", "POST001", "MG005", "FIG003"],
+    "CUST0006": ["MG006", "MG007", "MG008", "POST007", "FIG011"],
+    "CUST0007": ["DC005", "DC006", "FIG004", "APP002"],
+    "CUST0008": ["MV003", "MV004", "FIG005", "APP004", "GAME002"],
+    "CUST0009": ["IMG002", "IMG003", "VT002", "BOOK002"],
+    "CUST0010": ["MG013", "MG014", "MG015", "FIG015", "POST008"],
+    "CUST0011": ["RARE001", "RARE002", "BOOK003", "ACC009"],
+    "CUST0012": ["APP003", "APP005", "APP008", "POST003"],
+    "CUST0013": ["GAME003", "GAME004", "GAME005"],
+    "CUST0014": ["MG009", "MG010", "FIG012", "FIG013", "POST009"],
+    "CUST0015": ["DC007", "MV005", "IMG004", "FIG006"],
+    "CUST0016": ["MG016", "MG017", "BOOK004", "BOOK005"],
+    "CUST0017": ["DC008", "MV006", "FIG007", "APP006"],
+    "CUST0018": ["APP007", "APP009", "POST004", "POST005"],
+    "CUST0019": ["GAME006", "GAME007", "RARE003"],
+    "CUST0020": ["MG018", "MG019", "VT003", "VT004"],
+    "CUST0021": ["DC009", "MV007", "IMG005"],
+    "CUST0022": ["FIG008", "FIG009", "APP010"],
+    "CUST0023": ["ACC002", "ACC003", "ACC004", "ACC005"],
+    "CUST0024": ["POST006", "POST010", "FIG014"],
+    "CUST0025": ["RARE004", "RARE005", "DC010", "MV008"]
+  },
+  "order_counter": 1,
+  "customer_counter": 26
+}
